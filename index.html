@@ -144,11 +144,73 @@
           </article>
         </div>
       </section>
-     
+    <!-- contact section has two blocks one for the form and another for the location details -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact Us</h2>
+        <div class="contact-info">
+          <section class="message-section" aria-labelledby="message-title">
+            <h3 id="message-title">Send us a message</h3>
+            <!-- we add a form for users to submit their messages so we use the form element -->
+            <form class="message-form" action="#" method="post">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+              <button type="submit">Send</button>
+            </form>
+          </section>
+<!-- in this block we add the location details -->
+          <section class="location" aria-labelledby="location-title">
+            <h3 id="location-title">Location</h3>
+            <!-- My actual AI prompt was "e add a Google Maps iframe for Algonquin
+             College in Ottawa inside the Location section. " and I used the help to add this map to the location section -->
+            <iframe
+              class="map"
+              src="https://maps.google.com/maps?q=Algonquin%20College%20Ottawa&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              title="Map showing Algonquin College in Ottawa"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </section>
+        </div>
+<!-- a table to display the hours of operation -->
+        <section class="hours" aria-labelledby="hours-title">
+          <h3 id="hours-title">Hours of Operation</h3>
+          <table class="hours-table">
+            <!-- thead for the table header tr for each row nd th for each column in that row-->
+            <thead>
+              <tr>
+                <th scope="col">Days</th>
+                <th scope="col">Hours</th>
+              </tr>
+            </thead>
+            <!-- tbody for the table body tr and th same as in the header table -->
+            <tbody>
+              <tr>
+                <th scope="row">Monday - Friday</th>
+                <td>9 AM - 6 PM</td>
+              </tr>
+              <tr>
+                <th scope="row">Saturday - Sunday</th>
+                <td>Closed</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
     </main>
 <!-- finally we add a footer for copyright information -->
     <footer class="footer">
-     
+      <p>&copy; Copyright Three Star Media, 2020</p>
+      <p>All images are taken from Unsplash</p>
     </footer>
   </body>
 </html>
